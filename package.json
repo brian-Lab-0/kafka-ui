@@ -1,0 +1,18 @@
+{
+  "name": "kafka-ui",
+  "version": "1.0.0",
+  "description": "Modern Kafka UI for cluster management",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build",
+    "start:prod": "cd backend && set NODE_ENV=production && npm start",
+    "dev": "start-dev.bat"
+  },
+  "keywords": [
+    "kafka",
+    "ui",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "MIT"
+}
